@@ -1,7 +1,7 @@
 ### Welcome to the Scoutmaster wiki!
 
 ***
-The best tool to elevate your scouting for FTC.
+The best tool to elevate your scouting for FTC. **THIS WIKI IS STILL WIP, THIS DATA MAY BE INACCURATE BY THE TIME OF FULL RELEASE**
 
 ## Getting Started
 To get started with scoutmaster, start by pressing on the sign in button to make an account
@@ -13,5 +13,14 @@ Then press sign up
 
 
 After that, just fill in the email you would like to use, and use a password you would like to use, this password must have at least 6 characters, at least one lower, and upper case character, and at least one number. After you sign up, a verification email will be sent to the email you signed up with, you can simply press on the link, and your account will have been made!
+
+## Setting up a group
+
+Once you sign in, you will see two options for your new account:
+
+<img width="978" height="252" alt="Capture" src="https://github.com/user-attachments/assets/831899cf-9dee-4231-b3f1-18d4119a0fe4" />
+
+Create a new group, and join an existing group, when you want to join an 
+
 
 
