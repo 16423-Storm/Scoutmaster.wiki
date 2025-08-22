@@ -12,5 +12,16 @@ This is a list of all teams at the competition that you have selected to scout. 
 
 <img width="246" height="445" alt="Capture" src="https://github.com/user-attachments/assets/e4096661-2c66-4ac3-abea-aab4c4572716" />
 
-With this, you can fill in all the info of a team, to fill in info for the text boxes, just fill it in, but to fill in auto paths, click on the auto paths button and you will see this.
+### Filling info + auto paths
+
+With this, you can fill in all the info of a team, to fill in info for the text boxes, just fill it in, but to fill in auto paths, click on the auto paths button and you will see two buttons, a red button with an X inside on the right, and a green button with "New Path" inside. To fill in a new auto path for a team, click on new path.
+
+<img width="159.5" height="173.5" alt="Capture" src="https://github.com/user-attachments/assets/56799d09-a736-46e1-9b3d-d0f05d763883" />
+
+To fill in an auto path, click on where the team's auto starts, and then you use points, meaning that to draw a line, you need to click on the starting point, and the end point. This is to be used for abstract paths, please do not make complex paths with too many points (> 30) as it will flood our api. Clicking clear will clear all previously plotted points, clicking exit will exit without saving previously plotted points, and clicking save & exit will save all points before exiting. **NOTE: YOU CANNOT EDIT AUTO PATHS ONCE THEY ARE SAVED AND EXITED**.
+
+<img width="479" height="121.5" alt="Capture" src="https://github.com/user-attachments/assets/c5f67841-927e-4675-a79a-9ee16ae8500b" />
+
+Once there is an auto in auto paths, you can click on it to enlarge it.
+
 
