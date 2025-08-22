@@ -29,13 +29,29 @@ To invite new members to the group, click the invite button, and it will bring u
 
 Simply fill out the email of the person you want to invite, and press continue, this will put them in the invite list below:
 
-<img width="581" height="94" alt="Capture" src="https://github.com/user-attachments/assets/cb305b4f-f299-4346-93b4-3245e904a492" />
+<img width="290.5" height="47" alt="Capture" src="https://github.com/user-attachments/assets/cb305b4f-f299-4346-93b4-3245e904a492" />
 
 Make sure to tell the person you are inviting the group id so that they can join.
 
 ### Removing members
 
 If you want to remove a member for any reason, simply hover over their email, and then click, the same can be used for removing an invite.
+
+### Setting up competition
+
+When you make a group, and you want to scout a specific competition, you need to set the competition, you can do that in the competition code search bar, seen in the top left here (top if on mobile):
+
+<img width="958" height="462" alt="Screenshot (968)" src="https://github.com/user-attachments/assets/a4cb8bca-3156-46f2-bf9c-fa1dee9d9015" />
+
+You just need to put the FIRST competition code (can be found on [FTCScout](https://ftcscout.org/) in the url of an event between the year and matches (e.g. ftcscout.org/events/2024/_**CAONCMP**_/matches), or on [FTC Event Web](ftc-events.firstinspires.org) at the end of the url of an event)
+
+Type this code you got, and it will dynamically display competitions that match this code.
+
+<img width="222" height="165.5" alt="Capture" src="https://github.com/user-attachments/assets/4e63c923-471b-4326-a1d2-2a7cae40d4ae" />
+
+Click on the event, and it will set it to the event currently being scouted!
+
+<img width="288" height="86.5" alt="Capture" src="https://github.com/user-attachments/assets/fb3971f4-1852-4f39-ba21-94ec0f99fcc3" />
 
 ## Join group
 
