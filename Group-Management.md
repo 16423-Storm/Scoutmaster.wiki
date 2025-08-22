@@ -2,10 +2,35 @@
 
 Once you sign in, you will see two options for your new account:
 
-<img width="978" height="252" alt="Capture" src="https://github.com/user-attachments/assets/831899cf-9dee-4231-b3f1-18d4119a0fe4" />
+<img width="489" height="126" alt="Capture" src="https://github.com/user-attachments/assets/831899cf-9dee-4231-b3f1-18d4119a0fe4" />
 
-### Create group
+## Create group
 
 When you press create group, it will lead to this screen:
 
-<img width="700" height="276" alt="Capture" src="https://github.com/user-attachments/assets/9990f101-7c57-43a7-bc4e-76059128c766" />
+<img width="350" height="138" alt="Capture" src="https://github.com/user-attachments/assets/9990f101-7c57-43a7-bc4e-76059128c766" />
+
+You simply need to type a group name into the input, and this can be anything (e.g. 16423 - STORM, or Pizza123), then click create group.
+That will end up leading to a screen that looks like this:
+
+<img width="958" height="462" alt="Screenshot (968)" src="https://github.com/user-attachments/assets/a4cb8bca-3156-46f2-bf9c-fa1dee9d9015" />
+
+### Admin powers
+
+As you see under manage members in the top right (second from the top if you are on mobile), there are a few things. There is a member list, which has two columns. One column is the email of a member, and the second is their admin status. It will display a checkmark if the user is an admin, and no checkmark if they are not.
+
+If you wish to give someone admin status, or remove someone's admin status, just simply switch the checkmark by clicking on it, then pressing the update button below. Be careful with this, and do not give admin powers to someone you do not trust.
+
+### Inviting new members
+
+To invite new members to the group, click the invite button, and it will bring up a popup like this:
+
+<img width="263" height="44.5" alt="Capture" src="https://github.com/user-attachments/assets/9259df99-7fff-4a29-9edb-389b87b1aeb8" />
+
+Simply fill out the email of the person you want to invite, and press continue, this will put them in the invite list below:
+
+<img width="581" height="94" alt="Capture" src="https://github.com/user-attachments/assets/cb305b4f-f299-4346-93b4-3245e904a492" />
+
+You can figure out how to join a group [here](#join-group)
+
+## Join group
