@@ -31,8 +31,14 @@ Simply fill out the email of the person you want to invite, and press continue, 
 
 <img width="581" height="94" alt="Capture" src="https://github.com/user-attachments/assets/cb305b4f-f299-4346-93b4-3245e904a492" />
 
+Make sure to tell the person you are inviting the group id so that they can join.
+
 ### Removing members
 
 If you want to remove a member for any reason, simply hover over their email, and then click, the same can be used for removing an invite.
 
 ## Join group
+
+If you want to join a group, just put in the group id, and press join!
+
+<img width="655" height="243" alt="Capture" src="https://github.com/user-attachments/assets/b23a14df-5c79-4e7a-aa92-6800d8e7e1c2" />
