@@ -1,4 +1,4 @@
-### Welcome to the Scoutmaster wiki!
+# **Welcome to the Scoutmaster wiki!**
 
 ***
 The best tool to elevate your scouting for FTC. **THIS WIKI IS STILL WIP, THIS DATA MAY BE INACCURATE BY THE TIME OF FULL RELEASE**
