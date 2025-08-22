@@ -24,4 +24,12 @@ To fill in an auto path, click on where the team's auto starts, and then you use
 
 Once there is an auto in auto paths, you can click on it to enlarge it.
 
+## Submitting Data
 
+When you click back on a specific team, it will delete all data, unless you go to the bottom and press submit, **NOTE: PRESSING SUBMIT WILL FINALIZE ALL DATA, AND MAKE YOU UNABLE TO EDIT IT AGAIN FOR THIS TEAM**.
+
+<img width="214.5" height="25" alt="Capture" src="https://github.com/user-attachments/assets/370cba5e-52ed-4b73-9481-bf293088f76a" />
+
+Once a team has their data submitted, you can safely go back, and a checkmark will appear under the scouted column beside their number!
+
+<img width="208" height="115" alt="Capture" src="https://github.com/user-attachments/assets/3491b56f-3bf4-46de-8775-5a9c17541d35" />
