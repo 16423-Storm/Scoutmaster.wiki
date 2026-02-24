@@ -1,7 +1,5 @@
 # **Welcome to the Scoutmaster wiki!**
 
-The best tool to elevate your scouting for FTC. **THIS WIKI IS STILL WIP, THIS DATA MAY BE INACCURATE BY THE TIME OF FULL RELEASE**
-
 ## Getting Started
 To get started with scoutmaster, start by pressing on the sign in button to make an account
 <img width="958" height="462" alt="Screenshot (966)" src="https://github.com/user-attachments/assets/f60b4b8e-3c09-4ef1-be5a-7adc083bc065" />
